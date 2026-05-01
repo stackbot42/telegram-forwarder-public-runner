@@ -12,7 +12,7 @@ jobs:
     steps:
       - name: Clone forwarder repo
         run: |
-          git clone https://x-access-token:${{ secrets.TOKEN }}@github.com/stackbot42/Other-channel-to-my-TG-channel-forwarder-.git forwarder
+          git clone https://x-access-token:${{ secrets.TOKEN }}@github.com/stackbot42/theTGRunnerPVT.git forwarder
 
       - name: Setup Python
         uses: actions/setup-python@v4
@@ -42,4 +42,4 @@ jobs:
           git add -f sent_ids.txt sent_urls.txt
           git diff --cached --quiet && echo "No changes" && exit 0
           git commit -m "update ids - $(date +'%Y-%m-%d %H:%M:%S')"
-          git push https://x-access-token:${{ secrets.TOKEN }}@github.com/stackbot42/Other-channel-to-my-TG-channel-forwarder-.git HEAD:main
+          git push https://x-access-token:${{ secrets.TOKEN }}@github.com/stackbot42/theTGRunnerPVT.git HEAD:main
